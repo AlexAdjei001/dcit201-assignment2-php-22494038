@@ -1,4 +1,5 @@
 <?php
+// Name: Alex Kwesi Adjei | Student ID: 22494038 | Question 1
 declare(strict_types=1);
 
 class StudentRecord
